@@ -1,6 +1,6 @@
 {
  "pc": "PC2",
- "generated_at": "2026-11-30T08:49:11",
+ "generated_at": "2026-11-30T08:49:50",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
@@ -34,8 +34,8 @@
    "note": "sinmido-recruit.com のコラム生成・投稿",
    "dir": {
     "size_mb": 7.7,
-    "files": 844,
-    "mtime": "2026-11-30T08:48:58"
+    "files": 845,
+    "mtime": "2026-11-30T08:49:45"
    },
    "git": {
     "last_commit": null,
@@ -51,7 +51,7 @@
     },
     {
      "label": "記事JSON",
-     "value": 330
+     "value": 331
     }
    ],
    "pc": "PC2"
@@ -228,7 +228,7 @@
    "dir": {
     "size_mb": 142.2,
     "files": 603,
-    "mtime": "2026-11-30T08:48:41"
+    "mtime": "2026-11-30T08:49:42"
    },
    "git": {
     "last_commit": "2026-11-19T08:49:01+09:00",
@@ -246,11 +246,11 @@
    "dir": {
     "size_mb": 0.1,
     "files": 15,
-    "mtime": "2026-11-30T08:49:09"
+    "mtime": "2026-11-30T08:49:47"
    },
    "git": {
-    "last_commit": "2026-11-29T23:44:18Z",
-    "commits": 509,
+    "last_commit": "2026-11-29T23:49:19Z",
+    "commits": 511,
     "uncommitted": 1
    },
    "days": 0,
