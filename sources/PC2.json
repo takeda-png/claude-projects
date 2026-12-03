@@ -1,14 +1,14 @@
 {
  "pc": "PC2",
- "generated_at": "2026-12-02T10:34:48",
+ "generated_at": "2026-12-03T15:25:25",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
    "note": "sinmido.com の記事生成・自動投稿",
    "dir": {
     "size_mb": 75.1,
-    "files": 647,
-    "mtime": "2026-12-02T09:36:51"
+    "files": 650,
+    "mtime": "2026-12-03T15:24:19"
    },
    "git": {
     "last_commit": "2026-09-02T09:14:05+09:00",
@@ -20,11 +20,11 @@
    "metrics": [
     {
      "label": "投稿ログ",
-     "value": 153
+     "value": 154
     },
     {
      "label": "記事JSON",
-     "value": 153
+     "value": 154
     }
    ],
    "pc": "PC2"
@@ -33,9 +33,9 @@
    "name": "リクルート自動コラム",
    "note": "sinmido-recruit.com のコラム生成・投稿",
    "dir": {
-    "size_mb": 8.5,
-    "files": 890,
-    "mtime": "2026-12-02T10:34:41"
+    "size_mb": 8.6,
+    "files": 896,
+    "mtime": "2026-12-03T15:25:15"
    },
    "git": {
     "last_commit": null,
@@ -51,7 +51,7 @@
     },
     {
      "label": "記事JSON",
-     "value": 346
+     "value": 350
     }
    ],
    "pc": "PC2"
@@ -69,7 +69,7 @@
     "commits": null,
     "uncommitted": 0
    },
-   "days": 172,
+   "days": 174,
    "status": "idle",
    "metrics": [
     {
@@ -97,7 +97,7 @@
     "mtime": "2026-10-30T11:31:30"
    },
    "git": null,
-   "days": 32,
+   "days": 34,
    "status": "idle",
    "metrics": [
     {
@@ -125,7 +125,7 @@
     "mtime": "2026-10-26T11:39:52"
    },
    "git": null,
-   "days": 36,
+   "days": 38,
    "status": "idle",
    "metrics": [
     {
@@ -153,7 +153,7 @@
     "mtime": "2026-10-05T09:31:38"
    },
    "git": null,
-   "days": 58,
+   "days": 59,
    "status": "idle",
    "metrics": [
     {
@@ -185,7 +185,7 @@
     "commits": 3,
     "uncommitted": 0
    },
-   "days": 154,
+   "days": 156,
    "status": "idle",
    "metrics": [],
    "pc": "PC2"
@@ -203,7 +203,7 @@
     "commits": 1,
     "uncommitted": 0
    },
-   "days": 229,
+   "days": 230,
    "status": "idle",
    "metrics": [],
    "pc": "PC2"
@@ -217,7 +217,7 @@
     "mtime": "2026-04-17T19:08:39"
    },
    "git": null,
-   "days": 228,
+   "days": 229,
    "status": "idle",
    "metrics": [],
    "pc": "PC2"
@@ -226,9 +226,9 @@
    "name": "工務店ダッシュボード(ANDPAD連携)",
    "note": "ANDPADの案件データを毎朝自動取得してダッシュボード化",
    "dir": {
-    "size_mb": 151.5,
-    "files": 619,
-    "mtime": "2026-12-02T09:28:22"
+    "size_mb": 158.9,
+    "files": 633,
+    "mtime": "2026-12-03T15:23:31"
    },
    "git": {
     "last_commit": "2026-11-19T08:49:01+09:00",
@@ -246,11 +246,11 @@
    "dir": {
     "size_mb": 0.1,
     "files": 15,
-    "mtime": "2026-12-02T10:34:43"
+    "mtime": "2026-12-03T15:25:08"
    },
    "git": {
-    "last_commit": "2026-12-02T00:37:21Z",
-    "commits": 527,
+    "last_commit": "2026-12-02T17:17:37Z",
+    "commits": 532,
     "uncommitted": 1
    },
    "days": 0,
