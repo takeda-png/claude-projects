@@ -1,14 +1,14 @@
 {
  "pc": "PC2",
- "generated_at": "2026-12-03T18:00:26",
+ "generated_at": "2026-12-04T09:19:27",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
    "note": "sinmido.com の記事生成・自動投稿",
    "dir": {
     "size_mb": 75.1,
-    "files": 650,
-    "mtime": "2026-12-03T15:24:19"
+    "files": 653,
+    "mtime": "2026-12-04T09:19:23"
    },
    "git": {
     "last_commit": "2026-09-02T09:14:05+09:00",
@@ -20,11 +20,11 @@
    "metrics": [
     {
      "label": "投稿ログ",
-     "value": 154
+     "value": 155
     },
     {
      "label": "記事JSON",
-     "value": 154
+     "value": 155
     }
    ],
    "pc": "PC2"
@@ -34,8 +34,8 @@
    "note": "sinmido-recruit.com のコラム生成・投稿",
    "dir": {
     "size_mb": 8.7,
-    "files": 903,
-    "mtime": "2026-12-03T15:32:19"
+    "files": 909,
+    "mtime": "2026-12-04T09:19:04"
    },
    "git": {
     "last_commit": null,
@@ -51,7 +51,7 @@
     },
     {
      "label": "記事JSON",
-     "value": 351
+     "value": 356
     }
    ],
    "pc": "PC2"
@@ -217,7 +217,7 @@
     "mtime": "2026-04-17T19:08:39"
    },
    "git": null,
-   "days": 229,
+   "days": 230,
    "status": "idle",
    "metrics": [],
    "pc": "PC2"
@@ -228,11 +228,11 @@
    "dir": {
     "size_mb": 158.9,
     "files": 633,
-    "mtime": "2026-12-03T17:54:41"
+    "mtime": "2026-12-03T18:49:45"
    },
    "git": {
-    "last_commit": "2026-12-03T18:00:06+09:00",
-    "commits": 52,
+    "last_commit": "2026-12-03T18:51:12+09:00",
+    "commits": 54,
     "uncommitted": 0
    },
    "days": 0,
@@ -246,11 +246,11 @@
    "dir": {
     "size_mb": 0.1,
     "files": 15,
-    "mtime": "2026-12-03T18:00:04"
+    "mtime": "2026-12-04T09:19:25"
    },
    "git": {
-    "last_commit": "2026-12-03T06:32:51Z",
-    "commits": 536,
+    "last_commit": "2026-12-03T21:23:17Z",
+    "commits": 539,
     "uncommitted": 1
    },
    "days": 0,
