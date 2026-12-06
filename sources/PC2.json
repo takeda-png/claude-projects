@@ -1,6 +1,6 @@
 {
  "pc": "PC2",
- "generated_at": "2026-12-04T18:00:05",
+ "generated_at": "2026-12-07T08:44:58",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
@@ -15,7 +15,7 @@
     "commits": null,
     "uncommitted": 0
    },
-   "days": 0,
+   "days": 2,
    "status": "active",
    "metrics": [
     {
@@ -42,7 +42,7 @@
     "commits": null,
     "uncommitted": 0
    },
-   "days": 0,
+   "days": 2,
    "status": "active",
    "metrics": [
     {
@@ -69,7 +69,7 @@
     "commits": null,
     "uncommitted": 0
    },
-   "days": 175,
+   "days": 177,
    "status": "idle",
    "metrics": [
     {
@@ -97,7 +97,7 @@
     "mtime": "2026-10-30T11:31:30"
    },
    "git": null,
-   "days": 35,
+   "days": 37,
    "status": "idle",
    "metrics": [
     {
@@ -125,7 +125,7 @@
     "mtime": "2026-10-26T11:39:52"
    },
    "git": null,
-   "days": 39,
+   "days": 41,
    "status": "idle",
    "metrics": [
     {
@@ -153,7 +153,7 @@
     "mtime": "2026-10-05T09:31:38"
    },
    "git": null,
-   "days": 60,
+   "days": 62,
    "status": "idle",
    "metrics": [
     {
@@ -185,7 +185,7 @@
     "commits": 3,
     "uncommitted": 0
    },
-   "days": 157,
+   "days": 159,
    "status": "idle",
    "metrics": [],
    "pc": "PC2"
@@ -203,7 +203,7 @@
     "commits": 1,
     "uncommitted": 0
    },
-   "days": 231,
+   "days": 233,
    "status": "idle",
    "metrics": [],
    "pc": "PC2"
@@ -217,7 +217,7 @@
     "mtime": "2026-04-17T19:08:39"
    },
    "git": null,
-   "days": 230,
+   "days": 233,
    "status": "idle",
    "metrics": [],
    "pc": "PC2"
@@ -226,9 +226,9 @@
    "name": "工務店ダッシュボード(ANDPAD連携)",
    "note": "ANDPADの案件データを毎朝自動取得してダッシュボード化",
    "dir": {
-    "size_mb": 171.5,
-    "files": 663,
-    "mtime": "2026-12-04T15:07:09"
+    "size_mb": 173.9,
+    "files": 680,
+    "mtime": "2026-12-07T08:44:56"
    },
    "git": {
     "last_commit": "2026-12-04T15:12:06+09:00",
@@ -246,11 +246,11 @@
    "dir": {
     "size_mb": 0.1,
     "files": 15,
-    "mtime": "2026-12-04T18:00:02"
+    "mtime": "2026-12-07T08:44:42"
    },
    "git": {
-    "last_commit": "2026-12-04T01:07:01Z",
-    "commits": 547,
+    "last_commit": "2026-12-06T03:02:29Z",
+    "commits": 552,
     "uncommitted": 1
    },
    "days": 0,
