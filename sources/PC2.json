@@ -1,6 +1,6 @@
 {
  "pc": "PC2",
- "generated_at": "2026-12-07T08:51:12",
+ "generated_at": "2026-12-07T08:57:04",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
@@ -33,9 +33,9 @@
    "name": "リクルート自動コラム",
    "note": "sinmido-recruit.com のコラム生成・投稿",
    "dir": {
-    "size_mb": 9.6,
-    "files": 933,
-    "mtime": "2026-12-07T08:50:38"
+    "size_mb": 9.7,
+    "files": 945,
+    "mtime": "2026-12-07T08:57:00"
    },
    "git": {
     "last_commit": null,
@@ -47,11 +47,11 @@
    "metrics": [
     {
      "label": "投稿ログ",
-     "value": 351
+     "value": 356
     },
     {
      "label": "記事JSON",
-     "value": 361
+     "value": 363
     }
    ],
    "pc": "PC2"
@@ -226,9 +226,9 @@
    "name": "工務店ダッシュボード(ANDPAD連携)",
    "note": "ANDPADの案件データを毎朝自動取得してダッシュボード化",
    "dir": {
-    "size_mb": 177.6,
-    "files": 684,
-    "mtime": "2026-12-07T08:50:39"
+    "size_mb": 177.5,
+    "files": 681,
+    "mtime": "2026-12-07T08:53:07"
    },
    "git": {
     "last_commit": "2026-12-04T15:12:06+09:00",
@@ -246,11 +246,11 @@
    "dir": {
     "size_mb": 0.1,
     "files": 15,
-    "mtime": "2026-12-07T08:51:01"
+    "mtime": "2026-12-07T08:57:01"
    },
    "git": {
-    "last_commit": "2026-12-06T23:45:08Z",
-    "commits": 554,
+    "last_commit": "2026-12-06T23:51:22Z",
+    "commits": 556,
     "uncommitted": 1
    },
    "days": 0,
