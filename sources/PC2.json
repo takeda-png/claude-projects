@@ -1,6 +1,6 @@
 {
  "pc": "PC2",
- "generated_at": "2026-12-07T08:57:04",
+ "generated_at": "2026-12-07T15:29:15",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
@@ -8,7 +8,7 @@
    "dir": {
     "size_mb": 76.6,
     "files": 665,
-    "mtime": "2026-12-07T08:50:21"
+    "mtime": "2026-12-07T15:27:25"
    },
    "git": {
     "last_commit": "2026-09-02T09:14:05+09:00",
@@ -33,9 +33,9 @@
    "name": "リクルート自動コラム",
    "note": "sinmido-recruit.com のコラム生成・投稿",
    "dir": {
-    "size_mb": 9.7,
-    "files": 945,
-    "mtime": "2026-12-07T08:57:00"
+    "size_mb": 9.8,
+    "files": 950,
+    "mtime": "2026-12-07T15:29:10"
    },
    "git": {
     "last_commit": null,
@@ -51,7 +51,7 @@
     },
     {
      "label": "記事JSON",
-     "value": 363
+     "value": 365
     }
    ],
    "pc": "PC2"
@@ -69,7 +69,7 @@
     "commits": null,
     "uncommitted": 0
    },
-   "days": 177,
+   "days": 178,
    "status": "idle",
    "metrics": [
     {
@@ -97,7 +97,7 @@
     "mtime": "2026-10-30T11:31:30"
    },
    "git": null,
-   "days": 37,
+   "days": 38,
    "status": "idle",
    "metrics": [
     {
@@ -125,7 +125,7 @@
     "mtime": "2026-10-26T11:39:52"
    },
    "git": null,
-   "days": 41,
+   "days": 42,
    "status": "idle",
    "metrics": [
     {
@@ -153,7 +153,7 @@
     "mtime": "2026-10-05T09:31:38"
    },
    "git": null,
-   "days": 62,
+   "days": 63,
    "status": "idle",
    "metrics": [
     {
@@ -185,7 +185,7 @@
     "commits": 3,
     "uncommitted": 0
    },
-   "days": 159,
+   "days": 160,
    "status": "idle",
    "metrics": [],
    "pc": "PC2"
@@ -203,7 +203,7 @@
     "commits": 1,
     "uncommitted": 0
    },
-   "days": 233,
+   "days": 234,
    "status": "idle",
    "metrics": [],
    "pc": "PC2"
@@ -228,11 +228,11 @@
    "dir": {
     "size_mb": 177.5,
     "files": 681,
-    "mtime": "2026-12-07T08:53:07"
+    "mtime": "2026-12-07T14:17:45"
    },
    "git": {
-    "last_commit": "2026-12-04T15:12:06+09:00",
-    "commits": 58,
+    "last_commit": "2026-12-07T14:19:40+09:00",
+    "commits": 59,
     "uncommitted": 0
    },
    "days": 0,
@@ -246,11 +246,11 @@
    "dir": {
     "size_mb": 0.1,
     "files": 15,
-    "mtime": "2026-12-07T08:57:01"
+    "mtime": "2026-12-07T15:29:11"
    },
    "git": {
-    "last_commit": "2026-12-06T23:51:22Z",
-    "commits": 556,
+    "last_commit": "2026-12-07T03:05:26Z",
+    "commits": 559,
     "uncommitted": 1
    },
    "days": 0,
