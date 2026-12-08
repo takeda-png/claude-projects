@@ -1,6 +1,6 @@
 {
  "pc": "TAKEDA",
- "generated_at": "2026-12-08T14:53:49",
+ "generated_at": "2026-12-08T16:34:59",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
@@ -156,17 +156,17 @@
    "name": "工務店DXスイート(デモ)",
    "note": "商談用デモ・GitHub Pages で公開中",
    "dir": {
-    "size_mb": 3.7,
-    "files": 7,
-    "mtime": "2026-11-04T19:07:18"
+    "size_mb": 7.4,
+    "files": 19,
+    "mtime": "2026-12-08T16:26:25"
    },
    "git": {
-    "last_commit": "2026-11-04T19:07:19+09:00",
-    "commits": 72,
+    "last_commit": "2026-12-08T16:26:21+09:00",
+    "commits": 77,
     "uncommitted": 0
    },
-   "days": 33,
-   "status": "idle",
+   "days": 0,
+   "status": "active",
    "metrics": [],
    "pc": "TAKEDA"
   },
