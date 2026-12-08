@@ -200,7 +200,37 @@
      "value": 1
     }
    ]
+  },
+  {
+   "name": "埼玉西部 DX・AIアンケート（5回目）",
+   "note": "後半は新文面・長文版/短縮版のA/B",
+   "pc": "PC2",
+   "manual": true,
+   "updated": "2026-12-08T15:28:59",
+   "metrics": [
+    {
+     "label": "送信済み",
+     "value": 1738,
+     "of": 1792
+    },
+    {
+     "label": "長文版",
+     "value": 672
+    },
+    {
+     "label": "短縮版",
+     "value": 674
+    },
+    {
+     "label": "除外",
+     "value": 5
+    },
+    {
+     "label": "お断り",
+     "value": 2
+    }
+   ]
   }
  ],
- "generated_at": "2026-11-19T14:46:53"
+ "generated_at": "2026-12-08T15:28:59"
 }
