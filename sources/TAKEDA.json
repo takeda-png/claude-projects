@@ -1,18 +1,18 @@
 {
  "pc": "TAKEDA",
- "generated_at": "2026-12-08T16:34:59",
+ "generated_at": "2026-12-09T18:52:03",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
    "note": "sinmido.com の記事生成・自動投稿",
    "dir": {
     "size_mb": 316.7,
-    "files": 1822,
-    "mtime": "2026-12-08T14:30:01"
+    "files": 1826,
+    "mtime": "2026-12-09T18:41:18"
    },
    "git": {
-    "last_commit": "2026-12-08T14:52:55+09:00",
-    "commits": 1724,
+    "last_commit": "2026-12-09T18:41:22+09:00",
+    "commits": 1730,
     "uncommitted": 0
    },
    "days": 0,
@@ -33,13 +33,13 @@
    "name": "リクルート自動コラム",
    "note": "sinmido-recruit.com のコラム生成・投稿",
    "dir": {
-    "size_mb": 13.5,
-    "files": 301,
-    "mtime": "2026-12-08T12:30:32"
+    "size_mb": 14.0,
+    "files": 307,
+    "mtime": "2026-12-09T17:50:02"
    },
    "git": {
-    "last_commit": "2026-12-08T13:19:10+09:00",
-    "commits": 215,
+    "last_commit": "2026-12-09T17:50:06+09:00",
+    "commits": 217,
     "uncommitted": 0
    },
    "days": 0,
@@ -69,7 +69,7 @@
     "commits": 28,
     "uncommitted": 0
    },
-   "days": 46,
+   "days": 47,
    "status": "idle",
    "metrics": [
     {
@@ -101,7 +101,7 @@
     "commits": 7,
     "uncommitted": 0
    },
-   "days": 62,
+   "days": 63,
    "status": "idle",
    "metrics": [
     {
@@ -133,7 +133,7 @@
     "commits": 12,
     "uncommitted": 0
    },
-   "days": 235,
+   "days": 236,
    "status": "idle",
    "metrics": [
     {
@@ -165,7 +165,7 @@
     "commits": 77,
     "uncommitted": 0
    },
-   "days": 0,
+   "days": 1,
    "status": "active",
    "metrics": [],
    "pc": "TAKEDA"
@@ -183,7 +183,7 @@
     "commits": 3,
     "uncommitted": 0
    },
-   "days": 88,
+   "days": 89,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
@@ -201,7 +201,7 @@
     "commits": 69,
     "uncommitted": 0
    },
-   "days": 26,
+   "days": 28,
    "status": "slow",
    "metrics": [],
    "pc": "TAKEDA"
@@ -219,7 +219,7 @@
     "commits": 2,
     "uncommitted": 0
    },
-   "days": 102,
+   "days": 103,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
@@ -237,7 +237,7 @@
     "commits": 4,
     "uncommitted": 0
    },
-   "days": 92,
+   "days": 93,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
@@ -255,7 +255,7 @@
     "commits": 1,
     "uncommitted": 0
    },
-   "days": 242,
+   "days": 243,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
@@ -269,7 +269,7 @@
     "mtime": "2026-10-21T11:04:51"
    },
    "git": null,
-   "days": 48,
+   "days": 49,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
@@ -283,7 +283,7 @@
     "mtime": "2026-09-01T13:59:20"
    },
    "git": null,
-   "days": 98,
+   "days": 99,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
@@ -297,7 +297,7 @@
     "mtime": "2026-06-25T10:39:07"
    },
    "git": null,
-   "days": 166,
+   "days": 167,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
@@ -315,7 +315,7 @@
     "commits": 1,
     "uncommitted": 0
    },
-   "days": 242,
+   "days": 243,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
@@ -329,7 +329,7 @@
     "mtime": "2026-03-06T18:09:38"
    },
    "git": null,
-   "days": 276,
+   "days": 278,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
