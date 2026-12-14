@@ -1,6 +1,6 @@
 {
  "pc": "PC2",
- "generated_at": "2026-12-14T09:41:02",
+ "generated_at": "2026-12-14T18:12:16",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
@@ -69,7 +69,7 @@
     "commits": null,
     "uncommitted": 0
    },
-   "days": 184,
+   "days": 185,
    "status": "idle",
    "metrics": [
     {
@@ -97,7 +97,7 @@
     "mtime": "2026-10-30T11:31:30"
    },
    "git": null,
-   "days": 44,
+   "days": 45,
    "status": "idle",
    "metrics": [
     {
@@ -125,7 +125,7 @@
     "mtime": "2026-10-26T11:39:52"
    },
    "git": null,
-   "days": 48,
+   "days": 49,
    "status": "idle",
    "metrics": [
     {
@@ -185,7 +185,7 @@
     "commits": 3,
     "uncommitted": 0
    },
-   "days": 166,
+   "days": 167,
    "status": "idle",
    "metrics": [],
    "pc": "PC2"
@@ -203,7 +203,7 @@
     "commits": 1,
     "uncommitted": 0
    },
-   "days": 240,
+   "days": 241,
    "status": "idle",
    "metrics": [],
    "pc": "PC2"
@@ -246,12 +246,12 @@
    "dir": {
     "size_mb": 0.1,
     "files": 15,
-    "mtime": "2026-12-14T09:40:50"
+    "mtime": "2026-12-14T18:12:12"
    },
    "git": {
-    "last_commit": "2026-12-14T09:40:50+09:00",
-    "commits": 600,
-    "uncommitted": 1
+    "last_commit": "2026-12-14T18:12:12+09:00",
+    "commits": 603,
+    "uncommitted": 0
    },
    "days": 0,
    "status": "active",
