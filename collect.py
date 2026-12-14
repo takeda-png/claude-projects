@@ -260,6 +260,7 @@ def build():
         ("採用コラム静的フロント", ["sinmido-recruitment-columns"], "採用コラムのHTMLフロント"),
         ("招待状送信ツール", ["invitation-sender"], "イベント招待の一括送信"),
         ("Meta広告アナリティクス", ["meta-ads-analytics"], "Meta広告の実績集計"),
+        ("工務店ダッシュボード(ANDPAD連携)", ["siaas-dashboard"], "ANDPADの案件データを毎朝自動取得してダッシュボード化"),
         ("プロジェクト状況ページ", ["claude-projects"], "このページ自体の生成スクリプト"),
     ]
     for name, names, note in others:
