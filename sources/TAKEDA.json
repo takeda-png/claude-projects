@@ -1,6 +1,6 @@
 {
  "pc": "TAKEDA",
- "generated_at": "2026-12-17T11:10:28",
+ "generated_at": "2026-12-17T15:14:22",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
@@ -8,11 +8,11 @@
    "dir": {
     "size_mb": 316.7,
     "files": 1827,
-    "mtime": "2026-12-17T08:58:07"
+    "mtime": "2026-12-17T14:30:01"
    },
    "git": {
-    "last_commit": "2026-12-17T09:28:18+09:00",
-    "commits": 1747,
+    "last_commit": "2026-12-17T14:47:07+09:00",
+    "commits": 1748,
     "uncommitted": 0
    },
    "days": 0,
@@ -34,12 +34,12 @@
    "note": "sinmido-recruit.com のコラム生成・投稿",
    "dir": {
     "size_mb": 14.7,
-    "files": 321,
-    "mtime": "2026-12-16T13:00:07"
+    "files": 322,
+    "mtime": "2026-12-17T12:59:14"
    },
    "git": {
-    "last_commit": "2026-12-16T13:03:26+09:00",
-    "commits": 228,
+    "last_commit": "2026-12-17T13:02:36+09:00",
+    "commits": 229,
     "uncommitted": 0
    },
    "days": 0,
@@ -101,7 +101,7 @@
     "commits": 7,
     "uncommitted": 0
    },
-   "days": 70,
+   "days": 71,
    "status": "idle",
    "metrics": [
     {
@@ -237,7 +237,7 @@
     "commits": 4,
     "uncommitted": 0
    },
-   "days": 100,
+   "days": 101,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
@@ -283,7 +283,7 @@
     "mtime": "2026-09-01T13:59:20"
    },
    "git": null,
-   "days": 106,
+   "days": 107,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
