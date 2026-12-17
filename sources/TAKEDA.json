@@ -1,6 +1,6 @@
 {
  "pc": "TAKEDA",
- "generated_at": "2026-12-17T15:14:22",
+ "generated_at": "2026-12-17T19:10:13",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
@@ -165,7 +165,7 @@
     "commits": 77,
     "uncommitted": 5
    },
-   "days": 5,
+   "days": 6,
    "status": "active",
    "metrics": [],
    "pc": "TAKEDA"
@@ -201,7 +201,7 @@
     "commits": 69,
     "uncommitted": 0
    },
-   "days": 35,
+   "days": 36,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
@@ -329,7 +329,7 @@
     "mtime": "2026-03-06T18:09:38"
    },
    "git": null,
-   "days": 285,
+   "days": 286,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
