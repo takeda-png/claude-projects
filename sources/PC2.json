@@ -1,6 +1,6 @@
 {
  "pc": "PC2",
- "generated_at": "2026-12-21T08:56:30",
+ "generated_at": "2026-12-22T08:45:22",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
@@ -69,7 +69,7 @@
     "commits": null,
     "uncommitted": 0
    },
-   "days": 191,
+   "days": 192,
    "status": "idle",
    "metrics": [
     {
@@ -97,7 +97,7 @@
     "mtime": "2026-10-30T11:31:30"
    },
    "git": null,
-   "days": 51,
+   "days": 52,
    "status": "idle",
    "metrics": [
     {
@@ -125,7 +125,7 @@
     "mtime": "2026-10-26T11:39:52"
    },
    "git": null,
-   "days": 55,
+   "days": 56,
    "status": "idle",
    "metrics": [
     {
@@ -153,7 +153,7 @@
     "mtime": "2026-10-05T09:31:38"
    },
    "git": null,
-   "days": 76,
+   "days": 77,
    "status": "idle",
    "metrics": [
     {
@@ -185,7 +185,7 @@
     "commits": 3,
     "uncommitted": 0
    },
-   "days": 173,
+   "days": 174,
    "status": "idle",
    "metrics": [],
    "pc": "PC2"
@@ -203,7 +203,7 @@
     "commits": 1,
     "uncommitted": 0
    },
-   "days": 247,
+   "days": 248,
    "status": "idle",
    "metrics": [],
    "pc": "PC2"
@@ -217,7 +217,7 @@
     "mtime": "2026-04-17T19:08:39"
    },
    "git": null,
-   "days": 247,
+   "days": 248,
    "status": "idle",
    "metrics": [],
    "pc": "PC2"
@@ -226,9 +226,9 @@
    "name": "工務店ダッシュボード(ANDPAD連携)",
    "note": "ANDPADの案件データを毎朝自動取得してダッシュボード化",
    "dir": {
-    "size_mb": 234.0,
-    "files": 802,
-    "mtime": "2026-12-21T08:54:58"
+    "size_mb": 234.1,
+    "files": 808,
+    "mtime": "2026-12-22T08:45:17"
    },
    "git": {
     "last_commit": "2026-12-07T14:19:40+09:00",
@@ -246,12 +246,12 @@
    "dir": {
     "size_mb": 0.1,
     "files": 15,
-    "mtime": "2026-12-21T08:56:28"
+    "mtime": "2026-12-22T08:44:47"
    },
    "git": {
-    "last_commit": "2026-12-20T23:53:18Z",
-    "commits": 653,
-    "uncommitted": 1
+    "last_commit": "2026-12-21T08:58:22Z",
+    "commits": 658,
+    "uncommitted": 0
    },
    "days": 0,
    "status": "active",
