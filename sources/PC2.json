@@ -1,14 +1,14 @@
 {
  "pc": "PC2",
- "generated_at": "2026-12-22T08:45:22",
+ "generated_at": "2026-12-22T08:56:14",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
    "note": "sinmido.com の記事生成・自動投稿",
    "dir": {
     "size_mb": 77.8,
-    "files": 784,
-    "mtime": "2026-12-21T08:53:01"
+    "files": 791,
+    "mtime": "2026-12-22T08:53:57"
    },
    "git": {
     "last_commit": "2026-09-02T09:14:05+09:00",
@@ -20,11 +20,11 @@
    "metrics": [
     {
      "label": "投稿ログ",
-     "value": 168
+     "value": 169
     },
     {
      "label": "記事JSON",
-     "value": 168
+     "value": 169
     }
    ],
    "pc": "PC2"
@@ -33,9 +33,9 @@
    "name": "リクルート自動コラム",
    "note": "sinmido-recruit.com のコラム生成・投稿",
    "dir": {
-    "size_mb": 11.2,
-    "files": 1111,
-    "mtime": "2026-12-21T08:56:07"
+    "size_mb": 11.3,
+    "files": 1127,
+    "mtime": "2026-12-22T08:56:00"
    },
    "git": {
     "last_commit": null,
@@ -47,11 +47,11 @@
    "metrics": [
     {
      "label": "投稿ログ",
-     "value": 401
+     "value": 406
     },
     {
      "label": "記事JSON",
-     "value": 410
+     "value": 415
     }
    ],
    "pc": "PC2"
@@ -226,9 +226,9 @@
    "name": "工務店ダッシュボード(ANDPAD連携)",
    "note": "ANDPADの案件データを毎朝自動取得してダッシュボード化",
    "dir": {
-    "size_mb": 234.1,
-    "files": 808,
-    "mtime": "2026-12-22T08:45:17"
+    "size_mb": 237.4,
+    "files": 804,
+    "mtime": "2026-12-22T08:55:59"
    },
    "git": {
     "last_commit": "2026-12-07T14:19:40+09:00",
@@ -246,11 +246,11 @@
    "dir": {
     "size_mb": 0.1,
     "files": 15,
-    "mtime": "2026-12-22T08:44:47"
+    "mtime": "2026-12-22T08:56:03"
    },
    "git": {
-    "last_commit": "2026-12-21T08:58:22Z",
-    "commits": 658,
+    "last_commit": "2026-12-21T23:45:51Z",
+    "commits": 660,
     "uncommitted": 0
    },
    "days": 0,
