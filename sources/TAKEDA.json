@@ -1,6 +1,6 @@
 {
  "pc": "TAKEDA",
- "generated_at": "2026-12-25T14:23:24",
+ "generated_at": "2026-12-25T17:33:24",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
@@ -8,11 +8,11 @@
    "dir": {
     "size_mb": 382.7,
     "files": 2205,
-    "mtime": "2026-12-25T13:45:58"
+    "mtime": "2026-12-25T14:30:02"
    },
    "git": {
-    "last_commit": "2026-12-25T13:46:01+09:00",
-    "commits": 1922,
+    "last_commit": "2026-12-25T14:30:14+09:00",
+    "commits": 1923,
     "uncommitted": 0
    },
    "days": 0,
@@ -165,7 +165,7 @@
     "commits": 77,
     "uncommitted": 5
    },
-   "days": 13,
+   "days": 14,
    "status": "slow",
    "metrics": [],
    "pc": "TAKEDA"
