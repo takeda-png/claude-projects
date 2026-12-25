@@ -1,18 +1,18 @@
 {
  "pc": "TAKEDA",
- "generated_at": "2026-12-25T12:02:13",
+ "generated_at": "2026-12-25T13:49:19",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
    "note": "sinmido.com の記事生成・自動投稿",
    "dir": {
     "size_mb": 382.7,
-    "files": 2204,
-    "mtime": "2026-12-25T10:07:16"
+    "files": 2205,
+    "mtime": "2026-12-25T13:45:58"
    },
    "git": {
-    "last_commit": "2026-12-25T10:08:45+09:00",
-    "commits": 1920,
+    "last_commit": "2026-12-25T13:46:01+09:00",
+    "commits": 1922,
     "uncommitted": 0
    },
    "days": 0,
@@ -34,12 +34,12 @@
    "note": "sinmido-recruit.com のコラム生成・投稿",
    "dir": {
     "size_mb": 19.3,
-    "files": 674,
-    "mtime": "2026-12-24T13:03:19"
+    "files": 675,
+    "mtime": "2026-12-25T12:30:19"
    },
    "git": {
-    "last_commit": "2026-12-24T14:03:18+09:00",
-    "commits": 404,
+    "last_commit": "2026-12-25T12:33:27+09:00",
+    "commits": 405,
     "uncommitted": 0
    },
    "days": 0,
@@ -101,7 +101,7 @@
     "commits": 7,
     "uncommitted": 0
    },
-   "days": 78,
+   "days": 79,
    "status": "idle",
    "metrics": [
     {
