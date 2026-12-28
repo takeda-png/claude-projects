@@ -1,6 +1,6 @@
 {
  "pc": "TAKEDA",
- "generated_at": "2026-12-27T15:51:59",
+ "generated_at": "2026-12-28T10:37:36",
  "projects": [
   {
    "name": "WordPress Webmaster AI",
@@ -8,11 +8,11 @@
    "dir": {
     "size_mb": 382.7,
     "files": 2205,
-    "mtime": "2026-12-27T14:43:56"
+    "mtime": "2026-12-28T09:17:38"
    },
    "git": {
-    "last_commit": "2026-12-27T14:44:17+09:00",
-    "commits": 1926,
+    "last_commit": "2026-12-28T09:33:37+09:00",
+    "commits": 1927,
     "uncommitted": 0
    },
    "days": 0,
@@ -133,7 +133,7 @@
     "commits": 12,
     "uncommitted": 0
    },
-   "days": 254,
+   "days": 255,
    "status": "idle",
    "metrics": [
     {
@@ -183,7 +183,7 @@
     "commits": 3,
     "uncommitted": 0
    },
-   "days": 107,
+   "days": 108,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
@@ -201,7 +201,7 @@
     "commits": 69,
     "uncommitted": 0
    },
-   "days": 45,
+   "days": 46,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
@@ -219,7 +219,7 @@
     "commits": 2,
     "uncommitted": 0
    },
-   "days": 121,
+   "days": 122,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
@@ -255,7 +255,7 @@
     "commits": 1,
     "uncommitted": 0
    },
-   "days": 261,
+   "days": 262,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
@@ -315,7 +315,7 @@
     "commits": 1,
     "uncommitted": 0
    },
-   "days": 261,
+   "days": 262,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
@@ -329,7 +329,7 @@
     "mtime": "2026-03-06T18:09:38"
    },
    "git": null,
-   "days": 295,
+   "days": 296,
    "status": "idle",
    "metrics": [],
    "pc": "TAKEDA"
